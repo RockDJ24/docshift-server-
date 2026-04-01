@@ -1,0 +1,4 @@
+flask>=3.0.0
+pdf2docx>=0.5.8
+werkzeug>=3.0.0
+gunicorn>=21.2.0
